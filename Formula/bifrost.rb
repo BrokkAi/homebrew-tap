@@ -2,22 +2,22 @@
 class Bifrost < Formula
   desc "Multi-language static analysis for agents, editors, and large repos"
   homepage "https://github.com/brokkai/bifrost"
-  version "0.17.3"
+  version "0.17.4"
   license "LGPL-3.0-only"
 
   on_macos do
-    url "https://github.com/brokkai/bifrost/releases/download/v0.17.3/bifrost-v0.17.3-universal-apple-darwin.tar.gz"
-    sha256 "ffe1dea35fbfa551610076991f08a9339d29a273e3beb5b81020ad0199bbc595"
+    url "https://github.com/brokkai/bifrost/releases/download/v0.17.4/bifrost-v0.17.4-universal-apple-darwin.tar.gz"
+    sha256 "8a7aa04cc50e2a126ff5b4002ad803c83f95c48ae2597105c967fbed5ff21dfc"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/brokkai/bifrost/releases/download/v0.17.3/bifrost-v0.17.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b2c033834c19b60f607e417f622e08db313585135543ce2ee17021a0adf93f4a"
+      url "https://github.com/brokkai/bifrost/releases/download/v0.17.4/bifrost-v0.17.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "55ef448c9cb7aa17cfeae9dadd44f19d0295730a9ee6271101c74999efea1abb"
     end
     on_arm do
-      url "https://github.com/brokkai/bifrost/releases/download/v0.17.3/bifrost-v0.17.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3ae74109490cf68553791fa476a30beb666de64edfcc9001ee9a6a33c07422a6"
+      url "https://github.com/brokkai/bifrost/releases/download/v0.17.4/bifrost-v0.17.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ca4861a1926fa3774436939e26672d0d6600cd47aeb61336c5e0192bc81a1f43"
     end
   end
 
