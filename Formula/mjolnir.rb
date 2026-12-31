@@ -2,28 +2,28 @@
 class Mjolnir < Formula
   desc "Rust terminal client for Agent Client Protocol (ACP) coding agents"
   homepage "https://github.com/brokkai/mjolnir"
-  version "3.16.0"
+  version "3.17.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_intel do
-      url "https://github.com/brokkai/mjolnir/releases/download/v3.16.0/brokk-mjolnir-v3.16.0-x86_64-apple-darwin.tar.gz"
-      sha256 "0fd9d571b223e88d6bd2af8c460a1b77ae05d6e97b77e042f45f577f7835273f"
+      url "https://github.com/brokkai/mjolnir/releases/download/v3.17.0/brokk-mjolnir-v3.17.0-x86_64-apple-darwin.tar.gz"
+      sha256 "52ec714fc4804decb3bbcd02e88ed92797a0378aadb7160cce3063e25e4aa5c2"
     end
     on_arm do
-      url "https://github.com/brokkai/mjolnir/releases/download/v3.16.0/brokk-mjolnir-v3.16.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a6c748e0d661fe72b23610ea9f35bfad9e63e7b252626f94fbd19a3dbe8d2c70"
+      url "https://github.com/brokkai/mjolnir/releases/download/v3.17.0/brokk-mjolnir-v3.17.0-aarch64-apple-darwin.tar.gz"
+      sha256 "dcbd76ec012f6f340280d389c9b7a113c11e43673dcf39d06a94fbe90c844fc7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/brokkai/mjolnir/releases/download/v3.16.0/brokk-mjolnir-v3.16.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5e344557f8e45332abdc3c9523d68888f2ffa65e13f67a020f5892d8c1a61b9a"
+      url "https://github.com/brokkai/mjolnir/releases/download/v3.17.0/brokk-mjolnir-v3.17.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a550a61d0cf6e6c45e9e6e01cc30f31636044b8c42028ee880babc4ec09d9148"
     end
     on_arm do
-      url "https://github.com/brokkai/mjolnir/releases/download/v3.16.0/brokk-mjolnir-v3.16.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b11d94cbec01b3680bfafbd0ce8fa9064e2bdb64eb51ba0ceac44ad6bf918159"
+      url "https://github.com/brokkai/mjolnir/releases/download/v3.17.0/brokk-mjolnir-v3.17.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "712aaae1caf174efd33596b92c7ab3694e7dc867c988fce539ad43d3a13c2bbf"
     end
   end
 
